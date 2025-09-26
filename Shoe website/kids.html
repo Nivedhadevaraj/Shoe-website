@@ -1,0 +1,390 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Kids footwear page</title>
+    <link rel="stylesheet" href="css/men.css">
+</head>
+
+<body>
+    <!--nav bar-->
+    <section class="nav">
+        <div class="logo">
+            <a href=" "><img src="images/logo.jpg" width="100"></a>
+        </div>
+        <a href=" ">
+            <div class="searchbar">
+                <img src="images/searchicon.PNG" width="20" height="20">
+                <p><span style="color:grey">Search here</span></p>
+            </div>
+        </a>
+        <div class="bartext">
+            <a href="index.html">
+                <p>Home</p>
+            </a>
+            <a href="about.html">
+                <p>About Us</p>
+            </a>
+            <a href="contactus.html">
+                <p>Contact Us</p>
+            </a>
+            <a href="loginpage.html">
+                <p>Login</p>
+            </a>
+            <a href="cart.html">
+                <p>Cart<img src="images/carticon.PNG"></p>
+            </a>
+        </div>
+    </section>
+    <!--navbar 2-->
+    <section class="navbar">
+        <div class="back">
+            <a href=" "><img src="images/backarrow.PNG" width="20" height="20">
+                <p>Back</p>
+            </a>
+        </div>
+        <h1>Setup.in</h1>
+    </section>
+    <hr>
+    <!--navbar 3-->
+    <section class="navv">
+
+        <div class="women">
+            <p>Womens</p>
+            <ul class="dropdown">
+                <dl>
+                    <dt>New arrival</dt>
+                    <dd>View all</dd>
+                    <dt>Sandals</dt>
+                    <dd>View all</dd>
+                    <dd>Flip flop</dd>
+                    <dd>Heels</dd>
+                    <dd>Slider</dd>
+                    <dt>Trainers</dt>
+                    <dd>Vew all</dd>
+                    <dd>Chumnky</dd>
+                    <dd>Lace up</dd>
+                    <dd>On</dd>
+                </dl>
+            </ul>
+        </div>
+        <div class="offer">
+            <p>Mens</p>
+            <ul class="dropdown">
+                <li>Save </li>
+                <li>Two pair for thousand</li>
+                <li>Clearance outlet</li>
+                <li>Boots Sale</li>
+            </ul>
+        </div>
+        <div class="offer">
+            <p><span style="color:red">Kids</span></p>
+            <ul class="dropdown">
+                <li>Save </li>
+                <li>Two pair for thousand</li>
+                <li>Clearance outlet</li>
+                <li>Boots Sale</li>
+            </ul>
+        </div>
+        <p>Brands</p>
+        <!--Wrap Offers and dropdown together -->
+        <div class="offer">
+            <p>Offers</p>
+            <ul class="dropdown">
+                <li>Save </li>
+                <li>Two pair for thousand</li>
+                <li>Clearance outlet</li>
+                <li>Boots Sale</li>
+            </ul>
+        </div>
+    </section>
+    <hr>
+    <!--nav bar 4-->
+    <section class="shadow">
+        <button id="filterBtn" class="filter-btn">Filters ⬅</button><hr>
+        <!-- Filter Bar -->
+        <div id="filterBar" class="filter-bar">
+
+            <div class="dropdown">
+                <button class="dropdown-btn">Style ▼</button>
+                <div class="dropdown-content">
+                    <p>New Arrivals</p>
+                    <p>Sandals</p>
+                    <p>Trainers</p>
+                    <p>Boots</p>
+                    <p>Slippers</p>
+                    <p>Canvas</p>
+                    <p>Summer Shop</p>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <button class="dropdown-btn">Size ▼</button>
+                <div class="dropdown-content">
+                    <p>Junior UK(3)</p>
+                    <p>UK(4)</p>
+                    <p>Adult UK(3)</p>
+                    <p>UK(4)</p>
+                    <p>UK(5)</p>
+                    <p>UK(6)</p>
+                    <p>UK(7)</p>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <button class="dropdown-btn">Brands ▼</button>
+                <div class="dropdown-content">
+                    <p>Becket</p>
+                    <p>Comfy Steps</p>
+                    <p>Kickers</p>
+                    <p>Lambretta</p>
+                    <p>Marvel</p>
+                    <p>Skechers</p>
+                    <p>Totes</p>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <button class="dropdown-btn">Color ▼</button>
+                <div class="dropdown-content">
+                    <p>Black</p>
+                    <p>Blue</p>
+                    <p>Orange</p>
+                    <p>Green</p>
+                    <p>Brown</p>
+                    <p>White</p>
+                    <p>Yellow</p>
+                    <p>Red</p>
+                    <p>Grey</p>
+                </div>
+            </div>
+
+            <button class="sort-btn">Sort By</button>
+        </div>
+
+        <script>
+            // Toggle filter bar
+            const filterBtn = document.getElementById("filterBtn");
+            const filterBar = document.getElementById("filterBar");
+
+            filterBtn.addEventListener("click", () => {
+                filterBar.style.display =
+                    filterBar.style.display === "block" ? "none" : "block";
+            });
+
+            // Dropdown toggle
+            document.querySelectorAll(".dropdown-btn").forEach(btn => {
+                btn.addEventListener("click", function () {
+                    this.parentElement.classList.toggle("active");
+                });
+            });
+        </script>
+        <!--Shoe gallery-->
+        <section class="menshoegallery">
+            <div class="galimg">
+                <img src="images/kids1.PNG">
+                <p>Comfy steps</p>
+                <p>Harlen mens Ten boat shoe</p>
+                <img src="images/star.PNG">
+                <p>MRP:₹2499</p>
+                <img src="images/colorpallete.PNG">
+                <div class="but">
+                    <button>Buy</button>
+                    <button class="blue">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="galimg">
+                <img src="images/kids2.PNG">
+                <p>Comfy steps</p>
+                <p>Harlen mens Ten boat shoe</p>
+                <img src="images/star.PNG">
+                <p>MRP:₹2499</p>
+                <img src="images/colorpallete.PNG">
+                <div class="but">
+                    <button>Buy</button>
+                    <button class="blue">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="galimg">
+                <img src="images/kids3.PNG">
+                <p>Comfy steps</p>
+                <p>Harlen mens Ten boat shoe</p>
+                <img src="images/star.PNG">
+                <p>MRP:₹2499</p>
+                <img src="images/colorpallete.PNG">
+                <div class="but">
+                    <button>Buy</button>
+                    <button class="blue">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="galimg">
+                <img src="images/kids4.PNG">
+                <p>Comfy steps</p>
+                <p>Harlen mens Ten boat shoe</p>
+                <img src="images/star.PNG">
+                <p>MRP:₹2499</p>
+                <img src="images/colorpallete.PNG">
+                <div class="but">
+                    <button>Buy</button>
+                    <button class="blue">Add to cart</button>
+                </div>
+            </div>
+            <div class="galimg">
+                <img src="images/kids5.PNG">
+                <p>Comfy steps</p>
+                <p>Harlen mens Ten boat shoe</p>
+                <img src="images/star.PNG">
+                <p>MRP:₹2499</p>
+                <img src="images/colorpallete.PNG">
+                <div class="but">
+                    <button>Buy</button>
+                    <button class="blue">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="galimg">
+                <img src="images/kids6.PNG">
+                <p>Comfy steps</p>
+                <p>Harlen mens Ten boat shoe</p>
+                <img src="images/star.PNG">
+                <p>MRP:₹2499</p>
+                <img src="images/colorpallete.PNG">
+                <div class="but">
+                    <button>Buy</button>
+                    <button class="blue">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="galimg">
+                <img src="images/kids7.PNG">
+                <p>Comfy steps</p>
+                <p>Harlen mens Ten boat shoe</p>
+                <img src="images/star.PNG">
+                <p>MRP:₹2499</p>
+                <img src="images/colorpallete.PNG">
+                <div class="but">
+                    <button>Buy</button>
+                    <button class="blue">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="galimg">
+                <img src="images/kids8.PNG">
+                <p>Comfy steps</p>
+                <p>Harlen mens Ten boat shoe</p>
+                <img src="images/star.PNG">
+                <p>MRP:₹2499</p>
+                <img src="images/colorpallete.PNG">
+                <div class="but">
+                    <button>Buy</button>
+                    <button class="blue">Add to cart</button>
+                </div>
+            </div>
+            <div class="galimg">
+                <img src="images/kids9.PNG">
+                <p>Comfy steps</p>
+                <p>Harlen mens Ten boat shoe</p>
+                <img src="images/star.PNG">
+                <p>MRP:₹2499</p>
+                <img src="images/colorpallete.PNG">
+                <div class="but">
+                    <button>Buy</button>
+                    <button class="blue">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="galimg">
+                <img src="images/kids10.PNG">
+                <p>Comfy steps</p>
+                <p>Harlen mens Ten boat shoe</p>
+                <img src="images/star.PNG">
+                <p>MRP:₹2499</p>
+                <img src="images/colorpallete.PNG">
+                <div class="but">
+                    <button>Buy</button>
+                    <button class="blue">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="galimg">
+                <img src="images/kids11.PNG">
+                <p>Comfy steps</p>
+                <p>Harlen mens Ten boat shoe</p>
+                <img src="images/star.PNG">
+                <p>MRP:₹2499</p>
+                <img src="images/colorpallete.PNG">
+                <div class="but">
+                    <button>Buy</button>
+                    <button class="blue">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="galimg">
+                <img src="images/kids3.PNG">
+                <p>Comfy steps</p>
+                <p>Harlen mens Ten boat shoe</p>
+                <img src="images/star.PNG">
+                <p>MRP:₹2499</p>
+                <img src="images/colorpallete.PNG">
+                <div class="but">
+                    <button>Buy</button>
+                    <button class="blue">Add to cart</button>
+                </div>
+            </div>
+        </section>
+        <button class="view">View All</button>
+
+
+<!--last page-->
+<section class="footer">
+    <div class="first">
+        <h1>Contact US</h1>
+        <p>We would like to hear from you!</p>
+        <p>Landline:XXXXXX</p>
+        <p>Whatsapp:XXXXXXXXXx</p>
+       <p>E-mail:stepup@gmail.com</p>
+       <p>Address:23hjhkj XXx</p>
+       <p>India</p>
+    </div>
+    <div class="first">
+        <h1>Shop</h1>
+        <ul>
+            <li>New in</li>
+            <li>Men</li>
+            <li>Women</li>
+            <li>Accessories</li>
+            <li>Heels</li>
+            <li>AboutUs</li>
+        </ul>
+    </div>
+    <div class="first">
+        <h1>Info</h1>
+        <ul>
+            <li>Search</li>
+            <li>Return & Exchange poliy</li>
+            <li>Privacy policy</li>
+            <li>Terms of service</li>
+            <li>Shipping policy</li>
+            <li>Blogs</li>
+        </ul>
+    </div>
+    <div class="first">
+        <h1>Socialmedia</h1>
+    <img src="images/socialmedia.PNG">
+    </div>
+     <div class="first">
+        <h1>Lets stay in Touch!...</h1>
+        <p>Signup for exclusive offers ,original storiesevents and more</p>
+        <p>Email</p>
+        <p class="block"><span style="color:grey">Enetr your mail</span></p>
+        <button>Subscribe</button>
+    </div>
+</section>
+</body>
+
+</html>
